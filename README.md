@@ -1,1 +1,0 @@
-# natalyagrinho2026
